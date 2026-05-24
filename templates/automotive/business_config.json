@@ -1,0 +1,130 @@
+{
+  "business_info": {
+    "name": "Tu Automotora",
+    "industry": "automotive",
+    "type": "products_services",
+    "size": "medium",
+    "contact": {
+      "phone": "+56 9 8808 3279",
+      "email": "contact@automotora.com",
+      "website": "www.automotora.com",
+      "social_media": {
+        "facebook": "automotora",
+        "instagram": "@automotora",
+        "twitter": "",
+        "linkedin": ""
+      }
+    },
+    "location": {
+      "address": "San Martín 665, Rancagua",
+      "city": "Rancagua",
+      "state": "O'Higgins",
+      "country": "Chile",
+      "coordinates": {
+        "latitude": -34.1708,
+        "longitude": -70.7449
+      }
+    },
+    "hours": {
+      "monday": "09:30-19:30",
+      "tuesday": "09:30-19:30",
+      "wednesday": "09:30-19:30",
+      "thursday": "09:30-19:30",
+      "friday": "09:30-19:30",
+      "saturday": "10:00-14:00",
+      "sunday": "closed"
+    },
+    "languages": ["es", "en"],
+    "currency": "CLP",
+    "timezone": "America/Santiago"
+  },
+  "products_services": {
+    "type": "products",
+    "categories": ["sedan", "suv", "hatchback", "pickup", "camioneta"],
+    "inventory_source": "google_sheets",
+    "pricing_visible": true,
+    "booking_enabled": true,
+    "quotation_enabled": true,
+    "financing_available": true,
+    "consignment_available": true,
+    "inventory_management": {
+      "real_time_sync": true,
+      "auto_update": true,
+      "low_stock_alert": true,
+      "featured_vehicles": true
+    }
+  },
+  "sales_process": {
+    "lead_capture": true,
+    "follow_up_automated": true,
+    "quotation_process": "automatic",
+    "booking_confirmation": true,
+    "test_drive_booking": true,
+    "financing_pre_approval": true,
+    "trade_in_evaluation": true,
+    "payment_integration": false,
+    "crm_integration": false
+  },
+  "features": {
+    "multi_language": true,
+    "file_sharing": true,
+    "location_sharing": true,
+    "appointment_scheduling": true,
+    "product_recommendations": true,
+    "price_negotiation": false,
+    "bulk_orders": false,
+    "customer_support": true,
+    "analytics": true,
+    "vehicle_history": true,
+    "insurance_options": true,
+    "warranty_info": true
+  },
+  "integrations": {
+    "whatsapp": {
+      "enabled": true,
+      "provider": "evolution_api",
+      "webhook_url": "",
+      "phone_number": ""
+    },
+    "google_sheets": {
+      "enabled": true,
+      "spreadsheet_id": "",
+      "sheets": {
+        "inventory": "Vehículos",
+        "customers": "Clientes",
+        "appointments": "Agendas",
+        "quotations": "Cotizaciones"
+      }
+    },
+    "email": {
+      "enabled": false,
+      "provider": "gmail",
+      "smtp_config": {}
+    },
+    "crm": {
+      "enabled": false,
+      "provider": "",
+      "api_key": ""
+    },
+    "payment": {
+      "enabled": false,
+      "provider": "transbank",
+      "public_key": "",
+      "secret_key": ""
+    }
+  },
+  "branding": {
+    "logo_url": "",
+    "primary_color": "#1e40af",
+    "secondary_color": "#64748b",
+    "font_family": "Arial",
+    "theme": "professional_modern"
+  },
+  "compliance": {
+    "data_privacy": true,
+    "gdpr_compliant": false,
+    "terms_accepted": false,
+    "cookie_consent": false,
+    "automotive_regulations": true
+  }
+}

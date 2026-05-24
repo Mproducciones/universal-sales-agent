@@ -1,0 +1,132 @@
+{
+  "business_info": {
+    "name": "Tu Inmobiliaria",
+    "industry": "real_estate",
+    "type": "services",
+    "size": "medium",
+    "contact": {
+      "phone": "+56 9 8808 3279",
+      "email": "contact@inmobiliaria.com",
+      "website": "www.inmobiliaria.com",
+      "social_media": {
+        "facebook": "inmobiliaria",
+        "instagram": "@inmobiliaria",
+        "twitter": "",
+        "linkedin": ""
+      }
+    },
+    "location": {
+      "address": "Av. Providencia 1234, Providencia",
+      "city": "Santiago",
+      "state": "Región Metropolitana",
+      "country": "Chile",
+      "coordinates": {
+        "latitude": -33.4506,
+        "longitude": -70.6803
+      }
+    },
+    "hours": {
+      "monday": "09:00-19:00",
+      "tuesday": "09:00-19:00",
+      "wednesday": "09:00-19:00",
+      "thursday": "09:00-19:00",
+      "friday": "09:00-19:00",
+      "saturday": "10:00-16:00",
+      "sunday": "closed"
+    },
+    "languages": ["es", "en"],
+    "currency": "CLP",
+    "timezone": "America/Santiago"
+  },
+  "products_services": {
+    "type": "services",
+    "categories": ["venta", "arriendo", "comercial", "terrenos", "proyectos"],
+    "inventory_source": "google_sheets",
+    "pricing_visible": true,
+    "booking_enabled": true,
+    "quotation_enabled": true,
+    "mortgage_available": true,
+    "legal_services": true,
+    "inventory_management": {
+      "real_time_sync": true,
+      "auto_update": true,
+      "featured_properties": true,
+      "price_alerts": true
+    }
+  },
+  "sales_process": {
+    "lead_capture": true,
+    "follow_up_automated": true,
+    "quotation_process": "automatic",
+    "booking_confirmation": true,
+    "virtual_tours": true,
+    "site_visits": true,
+    "mortgage_pre_approval": true,
+    "legal_documentation": true,
+    "payment_integration": false,
+    "crm_integration": false
+  },
+  "features": {
+    "multi_language": true,
+    "file_sharing": true,
+    "location_sharing": true,
+    "appointment_scheduling": true,
+    "property_recommendations": true,
+    "price_negotiation": false,
+    "bulk_orders": false,
+    "customer_support": true,
+    "analytics": true,
+    "virtual_tours": true,
+    "neighborhood_info": true,
+    "market_analysis": true,
+    "legal_info": true
+  },
+  "integrations": {
+    "whatsapp": {
+      "enabled": true,
+      "provider": "evolution_api",
+      "webhook_url": "",
+      "phone_number": ""
+    },
+    "google_sheets": {
+      "enabled": true,
+      "spreadsheet_id": "",
+      "sheets": {
+        "properties": "Propiedades",
+        "customers": "Clientes",
+        "appointments": "Visitas",
+        "contracts": "Contratos"
+      }
+    },
+    "email": {
+      "enabled": false,
+      "provider": "gmail",
+      "smtp_config": {}
+    },
+    "crm": {
+      "enabled": false,
+      "provider": "",
+      "api_key": ""
+    },
+    "payment": {
+      "enabled": false,
+      "provider": "",
+      "public_key": "",
+      "secret_key": ""
+    }
+  },
+  "branding": {
+    "logo_url": "",
+    "primary_color": "#059669",
+    "secondary_color": "#64748b",
+    "font_family": "Arial",
+    "theme": "professional_trusted"
+  },
+  "compliance": {
+    "data_privacy": true,
+    "gdpr_compliant": false,
+    "terms_accepted": false,
+    "cookie_consent": false,
+    "real_estate_regulations": true
+  }
+}

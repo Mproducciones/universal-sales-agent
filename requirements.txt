@@ -1,0 +1,29 @@
+# Universal Sales Agent — Dependencies
+# Python 3.11+
+
+# API
+fastapi==0.115.0
+uvicorn[standard]==0.30.0
+python-multipart==0.0.9
+pydantic==2.7.0
+
+# Config
+python-dotenv==1.0.1
+
+# LLM (instala solo el que uses)
+groq==0.9.0
+openai==1.30.0
+
+# WhatsApp
+twilio==9.1.0
+
+# Base de datos
+supabase==2.4.0
+
+# Utilities
+httpx==0.27.0
+python-dateutil==2.9.0
+pytz==2024.1
+
+# Dev
+uvicorn[standard]==0.30.0

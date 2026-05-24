@@ -1,0 +1,122 @@
+{
+  "business_info": {
+    "name": "Automotora del Sur",
+    "industry": "automotive",
+    "type": "products_services",
+    "size": "small",
+    "contact": {
+      "phone": "+56 9 8765 4321",
+      "email": "ventas@automotoradelsur.cl",
+      "website": "www.automotoradelsur.cl",
+      "whatsapp": "+56987654321",
+      "social_media": {
+        "facebook": "fb.com/automotoradelsur",
+        "instagram": "@automotoradelsur"
+      }
+    },
+    "location": {
+      "address": "Av. Libertador Bernardo O'Higgins 1234",
+      "city": "Santiago",
+      "region": "Metropolitana",
+      "country": "Chile",
+      "commune": "Santiago Centro",
+      "coordinates": {
+        "latitude": -33.4569,
+        "longitude": -70.6483
+      }
+    },
+    "hours": {
+      "monday": "09:00-19:00",
+      "tuesday": "09:00-19:00",
+      "wednesday": "09:00-19:00",
+      "thursday": "09:00-19:00",
+      "friday": "09:00-19:00",
+      "saturday": "10:00-14:00",
+      "sunday": "closed"
+    },
+    "languages": ["es"],
+    "currency": "CLP",
+    "timezone": "America/Santiago"
+  },
+  "products_services": {
+    "type": "products",
+    "description": "Concesionaria de vehículos nuevos y usados. Marcas Toyota, Hyundai, Kia. Financiamiento disponible vía Banco de Chile y BCI. Test drive sin costo previa cita.",
+    "categories": [
+      {
+        "name": "Autos Nuevos",
+        "description": "Toyota Corolla, RAV4, Yaris · Hyundai Tucson, Accent · Kia Sportage, Rio",
+        "price_range": "desde $8.990.000 CLP"
+      },
+      {
+        "name": "Autos Usados Certificados",
+        "description": "Vehículos con revisión técnica al día, garantía 6 meses y SOAP incluido",
+        "price_range": "desde $4.500.000 CLP"
+      },
+      {
+        "name": "Financiamiento",
+        "description": "Pie desde 20%, cuotas hasta 60 meses, aprobación en 24 horas",
+        "price_range": "Tasa desde 0,99% mensual"
+      },
+      {
+        "name": "Servicio Técnico",
+        "description": "Mantenciones, revisiones, cambio de aceite. Taller certificado.",
+        "price_range": "desde $49.990 CLP"
+      }
+    ],
+    "pricing_visible": true,
+    "booking_enabled": true,
+    "quotation_enabled": true,
+    "test_drive_enabled": true,
+    "financing_available": true,
+    "payment_methods": ["efectivo", "transferencia", "Transbank", "financiamiento banco"]
+  },
+  "sales_process": {
+    "lead_capture": true,
+    "follow_up_automated": true,
+    "quotation_process": "automatic",
+    "booking_confirmation": true,
+    "test_drive_scheduling": true,
+    "financing_pre_approval": true
+  },
+  "features": {
+    "multi_language": false,
+    "appointment_scheduling": true,
+    "product_recommendations": true,
+    "price_negotiation": false,
+    "customer_support": true,
+    "analytics": true,
+    "lead_capture": true
+  },
+  "integrations": {
+    "whatsapp": {
+      "enabled": true,
+      "provider": "twilio",
+      "webhook_url": "",
+      "phone_number": ""
+    },
+    "google_sheets": {
+      "enabled": false,
+      "spreadsheet_id": "",
+      "sheets": {
+        "inventory": "Vehiculos",
+        "customers": "Clientes",
+        "test_drives": "Test_Drives"
+      }
+    },
+    "payment": {
+      "enabled": false,
+      "provider": "flow",
+      "api_key": ""
+    }
+  },
+  "branding": {
+    "primary_color": "#1a1a2e",
+    "secondary_color": "#e94560",
+    "theme": "professional"
+  },
+  "compliance": {
+    "data_privacy": true,
+    "ley_proteccion_datos_chile": true,
+    "terms_accepted": false
+  }
+}

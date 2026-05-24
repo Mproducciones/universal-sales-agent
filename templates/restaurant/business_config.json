@@ -1,0 +1,133 @@
+{
+  "business_info": {
+    "name": "Tu Restaurante",
+    "industry": "restaurant",
+    "type": "services",
+    "size": "small",
+    "contact": {
+      "phone": "+56 9 8808 3279",
+      "email": "reservas@restaurante.com",
+      "website": "www.restaurante.com",
+      "social_media": {
+        "facebook": "restaurant",
+        "instagram": "@restaurant",
+        "twitter": "",
+        "linkedin": ""
+      }
+    },
+    "location": {
+      "address": "Bellavista 234, Bellavista",
+      "city": "Santiago",
+      "state": "Región Metropolitana",
+      "country": "Chile",
+      "coordinates": {
+        "latitude": -33.4359,
+        "longitude": -70.6399
+      }
+    },
+    "hours": {
+      "monday": "12:00-23:00",
+      "tuesday": "12:00-23:00",
+      "wednesday": "12:00-23:00",
+      "thursday": "12:00-23:00",
+      "friday": "12:00-00:00",
+      "saturday": "12:00-00:00",
+      "sunday": "12:00-22:00"
+    },
+    "languages": ["es", "en"],
+    "currency": "CLP",
+    "timezone": "America/Santiago"
+  },
+  "products_services": {
+    "type": "services",
+    "categories": ["entradas", "platos_fondos", "postres", "bebidas", "vinos", "menú_día"],
+    "inventory_source": "google_sheets",
+    "pricing_visible": true,
+    "booking_enabled": true,
+    "quotation_enabled": false,
+    "delivery_available": true,
+    "takeout_available": true,
+    "catering_available": true,
+    "inventory_management": {
+      "real_time_sync": true,
+      "auto_update": true,
+      "menu_updates": true,
+      "special_offers": true
+    }
+  },
+  "sales_process": {
+    "lead_capture": true,
+    "follow_up_automated": true,
+    "reservation_confirmation": true,
+    "booking_confirmation": true,
+    "order_tracking": true,
+    "delivery_tracking": true,
+    "special_occasions": true,
+    "group_reservations": true,
+    "payment_integration": false,
+    "crm_integration": false
+  },
+  "features": {
+    "multi_language": true,
+    "file_sharing": true,
+    "location_sharing": true,
+    "appointment_scheduling": true,
+    "menu_recommendations": true,
+    "price_negotiation": false,
+    "bulk_orders": true,
+    "customer_support": true,
+    "analytics": true,
+    "online_menu": true,
+    "dietary_preferences": true,
+    "allergen_info": true,
+    "special_offers": true
+  },
+  "integrations": {
+    "whatsapp": {
+      "enabled": true,
+      "provider": "evolution_api",
+      "webhook_url": "",
+      "phone_number": ""
+    },
+    "google_sheets": {
+      "enabled": true,
+      "spreadsheet_id": "",
+      "sheets": {
+        "menu": "Menú",
+        "reservations": "Reservas",
+        "customers": "Clientes",
+        "orders": "Pedidos"
+      }
+    },
+    "email": {
+      "enabled": false,
+      "provider": "gmail",
+      "smtp_config": {}
+    },
+    "crm": {
+      "enabled": false,
+      "provider": "",
+      "api_key": ""
+    },
+    "payment": {
+      "enabled": false,
+      "provider": "",
+      "public_key": "",
+      "secret_key": ""
+    }
+  },
+  "branding": {
+    "logo_url": "",
+    "primary_color": "#dc2626",
+    "secondary_color": "#64748b",
+    "font_family": "Arial",
+    "theme": "warm_welcoming"
+  },
+  "compliance": {
+    "data_privacy": true,
+    "gdpr_compliant": false,
+    "terms_accepted": false,
+    "cookie_consent": false,
+    "food_safety_regulations": true
+  }
+}
